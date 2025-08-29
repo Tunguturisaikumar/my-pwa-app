@@ -1,0 +1,10 @@
+<div style="text-align:center; margin-top: 50px;">
+  <h1>🚀 Welcome to My Angular PWA!</h1>
+  <p>This app works offline too 🎉</p>
+
+  <button (click)="addMessage()">Add Message</button>
+
+  <ul>
+    <li *ngFor="let msg of messages">{{ msg }}</li>
+  </ul>
+</div>
